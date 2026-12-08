@@ -1,18 +1,18 @@
 {
   "categorize": {
     "status": "success",
-    "started_at": "2026-12-08T01:00:58.796835+00:00",
-    "finished_at": "2026-12-08T01:01:28.045298+00:00",
+    "started_at": "2026-12-08T22:50:43.832410+00:00",
+    "finished_at": "2026-12-08T22:51:11.340277+00:00",
     "items_processed": 10,
     "items_new": 10,
     "llm_errors": 0,
-    "llm_cost_usd": 0.035692,
+    "llm_cost_usd": 0.037255,
     "error_message": null
   },
   "digest": {
     "status": "success",
-    "started_at": "2026-12-08T01:01:29.160466+00:00",
-    "finished_at": "2026-12-08T01:01:30.582933+00:00",
+    "started_at": "2026-12-08T22:51:12.231307+00:00",
+    "finished_at": "2026-12-08T22:51:12.551059+00:00",
     "items_processed": 4,
     "items_new": 4,
     "llm_errors": 0,
@@ -21,8 +21,8 @@
   },
   "pipeline": {
     "status": "success",
-    "started_at": "2026-12-08T00:52:50.040434+00:00",
-    "finished_at": "2026-12-08T01:01:30.799137+00:00",
+    "started_at": "2026-12-08T22:41:30.814101+00:00",
+    "finished_at": "2026-12-08T22:51:12.650643+00:00",
     "items_processed": 4,
     "items_new": 0,
     "llm_errors": 0,
@@ -31,22 +31,22 @@
   },
   "discovery": {
     "status": "success",
-    "started_at": "2026-12-08T00:52:55.400788+00:00",
-    "finished_at": "2026-12-08T00:52:58.419945+00:00",
-    "items_processed": 1,
-    "items_new": 1,
+    "started_at": "2026-12-08T22:41:36.451582+00:00",
+    "finished_at": "2026-12-08T22:41:37.887972+00:00",
+    "items_processed": 0,
+    "items_new": 0,
     "llm_errors": 0,
     "llm_cost_usd": 0.0,
     "error_message": null
   },
   "digest_source": {
     "status": "success",
-    "started_at": "2026-12-08T00:53:00.912333+00:00",
-    "finished_at": "2026-12-08T01:00:57.004838+00:00",
-    "items_processed": 9,
-    "items_new": 9,
+    "started_at": "2026-12-08T22:41:40.473370+00:00",
+    "finished_at": "2026-12-08T22:50:42.469269+00:00",
+    "items_processed": 10,
+    "items_new": 10,
     "llm_errors": 0,
-    "llm_cost_usd": 0.07910799999999998,
+    "llm_cost_usd": 0.1190309,
     "error_message": null
   }
 }
