@@ -1,18 +1,18 @@
 {
   "categorize": {
     "status": "success",
-    "started_at": "2026-12-13T03:30:10.694016+00:00",
-    "finished_at": "2026-12-13T03:30:45.120756+00:00",
-    "items_processed": 11,
-    "items_new": 11,
+    "started_at": "2026-12-14T02:53:13.959563+00:00",
+    "finished_at": "2026-12-14T02:53:47.737774+00:00",
+    "items_processed": 14,
+    "items_new": 14,
     "llm_errors": 0,
-    "llm_cost_usd": 0.039067,
+    "llm_cost_usd": 0.053343999999999996,
     "error_message": null
   },
   "digest": {
     "status": "success",
-    "started_at": "2026-12-13T03:30:46.231579+00:00",
-    "finished_at": "2026-12-13T03:30:50.241714+00:00",
+    "started_at": "2026-12-14T02:53:48.614298+00:00",
+    "finished_at": "2026-12-14T02:53:49.118223+00:00",
     "items_processed": 5,
     "items_new": 5,
     "llm_errors": 0,
@@ -21,8 +21,8 @@
   },
   "pipeline": {
     "status": "success",
-    "started_at": "2026-12-13T03:24:14.959270+00:00",
-    "finished_at": "2026-12-13T03:30:50.945319+00:00",
+    "started_at": "2026-12-14T02:44:46.593110+00:00",
+    "finished_at": "2026-12-14T02:53:49.226727+00:00",
     "items_processed": 4,
     "items_new": 0,
     "llm_errors": 0,
@@ -31,22 +31,22 @@
   },
   "discovery": {
     "status": "success",
-    "started_at": "2026-12-13T03:24:20.148816+00:00",
-    "finished_at": "2026-12-13T03:24:31.043171+00:00",
-    "items_processed": 2,
-    "items_new": 2,
+    "started_at": "2026-12-14T02:44:51.452739+00:00",
+    "finished_at": "2026-12-14T02:44:57.781906+00:00",
+    "items_processed": 4,
+    "items_new": 4,
     "llm_errors": 0,
-    "llm_cost_usd": 0.0001715,
+    "llm_cost_usd": 0.00034659999999999997,
     "error_message": null
   },
   "digest_source": {
     "status": "success",
-    "started_at": "2026-12-13T03:24:34.626032+00:00",
-    "finished_at": "2026-12-13T03:30:07.809532+00:00",
-    "items_processed": 9,
-    "items_new": 9,
+    "started_at": "2026-12-14T02:45:00.464288+00:00",
+    "finished_at": "2026-12-14T02:53:12.060815+00:00",
+    "items_processed": 10,
+    "items_new": 10,
     "llm_errors": 0,
-    "llm_cost_usd": 0.08623649999999998,
+    "llm_cost_usd": 0.0873012,
     "error_message": null
   }
 }
