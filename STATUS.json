@@ -1,52 +1,52 @@
 {
   "categorize": {
     "status": "success",
-    "started_at": "2026-12-15T09:08:03.853419+00:00",
-    "finished_at": "2026-12-15T09:08:18.155891+00:00",
-    "items_processed": 5,
-    "items_new": 5,
+    "started_at": "2026-12-16T05:30:00.947144+00:00",
+    "finished_at": "2026-12-16T05:30:41.544443+00:00",
+    "items_processed": 12,
+    "items_new": 12,
     "llm_errors": 0,
-    "llm_cost_usd": 0.019062000000000003,
+    "llm_cost_usd": 0.046334999999999994,
     "error_message": null
   },
   "digest": {
     "status": "success",
-    "started_at": "2026-12-15T09:08:19.128938+00:00",
-    "finished_at": "2026-12-15T09:08:19.724053+00:00",
+    "started_at": "2026-12-16T05:30:42.399795+00:00",
+    "finished_at": "2026-12-16T05:30:45.633245+00:00",
+    "items_processed": 8,
+    "items_new": 8,
+    "llm_errors": 0,
+    "llm_cost_usd": 0.0,
+    "error_message": null
+  },
+  "pipeline": {
+    "status": "success",
+    "started_at": "2026-12-16T05:18:04.190332+00:00",
+    "finished_at": "2026-12-16T05:30:46.184001+00:00",
+    "items_processed": 4,
+    "items_new": 0,
+    "llm_errors": 0,
+    "llm_cost_usd": 0.0,
+    "error_message": null
+  },
+  "discovery": {
+    "status": "success",
+    "started_at": "2026-12-16T05:18:08.532649+00:00",
+    "finished_at": "2026-12-16T05:18:14.238923+00:00",
     "items_processed": 2,
     "items_new": 2,
     "llm_errors": 0,
     "llm_cost_usd": 0.0,
     "error_message": null
   },
-  "pipeline": {
-    "status": "partial",
-    "started_at": "2026-12-15T09:00:12.620207+00:00",
-    "finished_at": "2026-12-15T09:08:19.837000+00:00",
-    "items_processed": 4,
-    "items_new": 0,
-    "llm_errors": 0,
-    "llm_cost_usd": 0.0,
-    "error_message": "discovery stage exited non-zero"
-  },
-  "discovery": {
-    "status": "success",
-    "started_at": "2026-12-14T02:44:51.452739+00:00",
-    "finished_at": "2026-12-14T02:44:57.781906+00:00",
-    "items_processed": 4,
-    "items_new": 4,
-    "llm_errors": 0,
-    "llm_cost_usd": 0.00034659999999999997,
-    "error_message": null
-  },
   "digest_source": {
     "status": "success",
-    "started_at": "2026-12-15T09:00:32.814572+00:00",
-    "finished_at": "2026-12-15T09:08:01.799925+00:00",
-    "items_processed": 5,
-    "items_new": 5,
+    "started_at": "2026-12-16T05:18:17.218076+00:00",
+    "finished_at": "2026-12-16T05:29:58.278411+00:00",
+    "items_processed": 10,
+    "items_new": 10,
     "llm_errors": 0,
-    "llm_cost_usd": 0.0725889,
+    "llm_cost_usd": 0.11743500000000001,
     "error_message": null
   }
 }
