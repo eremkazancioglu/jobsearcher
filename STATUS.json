@@ -1,28 +1,28 @@
 {
   "categorize": {
     "status": "success",
-    "started_at": "2026-12-17T03:41:13.290541+00:00",
-    "finished_at": "2026-12-17T03:41:23.844076+00:00",
-    "items_processed": 4,
-    "items_new": 4,
+    "started_at": "2026-12-17T17:28:56.392385+00:00",
+    "finished_at": "2026-12-17T17:29:56.405893+00:00",
+    "items_processed": 22,
+    "items_new": 22,
     "llm_errors": 0,
-    "llm_cost_usd": 0.015243999999999997,
+    "llm_cost_usd": 0.08415099999999998,
     "error_message": null
   },
   "digest": {
     "status": "success",
-    "started_at": "2026-12-17T03:41:24.665590+00:00",
-    "finished_at": "2026-12-17T03:41:24.985997+00:00",
-    "items_processed": 0,
-    "items_new": 0,
+    "started_at": "2026-12-17T17:29:57.318012+00:00",
+    "finished_at": "2026-12-17T17:29:58.690177+00:00",
+    "items_processed": 9,
+    "items_new": 9,
     "llm_errors": 0,
     "llm_cost_usd": 0.0,
     "error_message": null
   },
   "pipeline": {
     "status": "success",
-    "started_at": "2026-12-17T03:39:34.913139+00:00",
-    "finished_at": "2026-12-17T03:41:25.063369+00:00",
+    "started_at": "2026-12-17T17:22:41.460576+00:00",
+    "finished_at": "2026-12-17T17:29:58.893759+00:00",
     "items_processed": 4,
     "items_new": 0,
     "llm_errors": 0,
@@ -31,22 +31,22 @@
   },
   "discovery": {
     "status": "success",
-    "started_at": "2026-12-17T03:39:40.342101+00:00",
-    "finished_at": "2026-12-17T03:39:41.279279+00:00",
-    "items_processed": 0,
-    "items_new": 0,
+    "started_at": "2026-12-17T17:22:45.277258+00:00",
+    "finished_at": "2026-12-17T17:22:54.239173+00:00",
+    "items_processed": 6,
+    "items_new": 6,
     "llm_errors": 0,
-    "llm_cost_usd": 0.0,
+    "llm_cost_usd": 0.0005107,
     "error_message": null
   },
   "digest_source": {
     "status": "success",
-    "started_at": "2026-12-17T03:39:43.471571+00:00",
-    "finished_at": "2026-12-17T03:41:11.504169+00:00",
-    "items_processed": 4,
-    "items_new": 4,
+    "started_at": "2026-12-17T17:22:56.281496+00:00",
+    "finished_at": "2026-12-17T17:28:54.702399+00:00",
+    "items_processed": 16,
+    "items_new": 16,
     "llm_errors": 0,
-    "llm_cost_usd": 0.0406665,
+    "llm_cost_usd": 0.1255342,
     "error_message": null
   }
 }
