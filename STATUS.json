@@ -1,33 +1,33 @@
 {
   "categorize": {
     "status": "success",
-    "started_at": "2026-12-26T17:06:12.801179+00:00",
-    "finished_at": "2026-12-26T17:06:30.846423+00:00",
-    "items_processed": 8,
-    "items_new": 8,
+    "started_at": "2026-12-27T03:01:46.047718+00:00",
+    "finished_at": "2026-12-27T03:01:52.411667+00:00",
+    "items_processed": 2,
+    "items_new": 2,
     "llm_errors": 0,
-    "llm_cost_usd": 0.029405,
+    "llm_cost_usd": 0.007708,
     "error_message": null
   },
   "digest": {
     "status": "success",
-    "started_at": "2026-12-26T17:06:31.558092+00:00",
-    "finished_at": "2026-12-26T17:06:31.859067+00:00",
-    "items_processed": 5,
-    "items_new": 5,
+    "started_at": "2026-12-27T03:01:53.716166+00:00",
+    "finished_at": "2026-12-27T03:01:57.484443+00:00",
+    "items_processed": 1,
+    "items_new": 1,
     "llm_errors": 0,
     "llm_cost_usd": 0.0,
     "error_message": null
   },
   "pipeline": {
-    "status": "success",
-    "started_at": "2026-12-26T17:01:23.265332+00:00",
-    "finished_at": "2026-12-26T17:06:31.920280+00:00",
+    "status": "partial",
+    "started_at": "2026-12-27T03:00:13.532873+00:00",
+    "finished_at": "2026-12-27T03:01:58.117347+00:00",
     "items_processed": 4,
     "items_new": 0,
     "llm_errors": 0,
     "llm_cost_usd": 0.0,
-    "error_message": null
+    "error_message": "discovery stage exited non-zero"
   },
   "discovery": {
     "status": "success",
@@ -41,12 +41,12 @@
   },
   "digest_source": {
     "status": "success",
-    "started_at": "2026-12-26T17:01:31.540865+00:00",
-    "finished_at": "2026-12-26T17:06:11.522149+00:00",
-    "items_processed": 8,
-    "items_new": 8,
+    "started_at": "2026-12-27T03:00:24.971057+00:00",
+    "finished_at": "2026-12-27T03:01:43.148513+00:00",
+    "items_processed": 2,
+    "items_new": 2,
     "llm_errors": 0,
-    "llm_cost_usd": 0.0580558,
+    "llm_cost_usd": 0.0210687,
     "error_message": null
   }
 }
