@@ -1,18 +1,18 @@
 {
   "categorize": {
-    "status": "success",
-    "started_at": "2026-12-31T03:59:41.538145+00:00",
-    "finished_at": "2026-12-31T03:59:41.538150+00:00",
+    "status": "partial",
+    "started_at": "2026-12-31T19:13:07.134050+00:00",
+    "finished_at": "2026-12-31T19:13:07.409435+00:00",
     "items_processed": 0,
     "items_new": 0,
-    "llm_errors": 0,
+    "llm_errors": 5,
     "llm_cost_usd": 0.0,
-    "error_message": null
+    "error_message": "ca1b5dc8-31c4-48d7-852b-ab97173a00f4 (Palantir Data Scientist): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiaLRY3pycC52JPwMnJkK'}; b2b4ac90-ed7d-494d-b873-b3d7d18ded05 (Advanced Health Data Scientist, Lead): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiaLRYGUqp26tfUvndiUD'}; 0e31faab-cba7-4afa-95bc-fe0cc6914fc2 (Product Data Scientist (Growth)): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiaLRYV7zLWUK4XkAdEvP'}; a702d2f1-2a4e-4eb6-98bc-b206c08998ac (Data Scientist 2-KR-6196): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiaLRYh2r4xXhXfw1Rrwc'}; dc27006b-7fe1-4e7e-abac-9b04388ead55 (Senior Data Scientist, Marketing Analytics): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiaLRYtw9HQYbvQaDuNuP'}"
   },
   "digest": {
     "status": "success",
-    "started_at": "2026-12-31T03:59:41.976294+00:00",
-    "finished_at": "2026-12-31T03:59:42.284218+00:00",
+    "started_at": "2026-12-31T19:13:08.605870+00:00",
+    "finished_at": "2026-12-31T19:13:09.663521+00:00",
     "items_processed": 0,
     "items_new": 0,
     "llm_errors": 0,
@@ -21,8 +21,8 @@
   },
   "pipeline": {
     "status": "success",
-    "started_at": "2026-12-31T03:59:31.179050+00:00",
-    "finished_at": "2026-12-31T03:59:42.356508+00:00",
+    "started_at": "2026-12-31T19:09:03.200407+00:00",
+    "finished_at": "2026-12-31T19:13:09.909889+00:00",
     "items_processed": 4,
     "items_new": 0,
     "llm_errors": 0,
@@ -31,22 +31,22 @@
   },
   "discovery": {
     "status": "success",
-    "started_at": "2026-12-31T03:59:36.476812+00:00",
-    "finished_at": "2026-12-31T03:59:37.657126+00:00",
-    "items_processed": 0,
-    "items_new": 0,
-    "llm_errors": 0,
+    "started_at": "2026-12-31T19:09:08.820844+00:00",
+    "finished_at": "2026-12-31T19:09:22.056995+00:00",
+    "items_processed": 5,
+    "items_new": 5,
+    "llm_errors": 8,
     "llm_cost_usd": 0.0,
     "error_message": null
   },
   "digest_source": {
     "status": "success",
-    "started_at": "2026-12-31T03:59:39.816964+00:00",
-    "finished_at": "2026-12-31T03:59:40.245166+00:00",
+    "started_at": "2026-12-31T19:09:25.151072+00:00",
+    "finished_at": "2026-12-31T19:13:04.799671+00:00",
     "items_processed": 0,
     "items_new": 0,
-    "llm_errors": 0,
-    "llm_cost_usd": 0.0,
+    "llm_errors": 43,
+    "llm_cost_usd": 0.030000000000000002,
     "error_message": null
   }
 }
