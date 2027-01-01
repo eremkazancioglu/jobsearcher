@@ -1,18 +1,18 @@
 {
   "categorize": {
     "status": "partial",
-    "started_at": "2027-01-01T04:18:28.910246+00:00",
-    "finished_at": "2027-01-01T04:18:29.363763+00:00",
+    "started_at": "2027-01-01T19:14:41.653052+00:00",
+    "finished_at": "2027-01-01T19:14:42.084733+00:00",
     "items_processed": 0,
     "items_new": 0,
-    "llm_errors": 5,
+    "llm_errors": 6,
     "llm_cost_usd": 0.0,
-    "error_message": "ca1b5dc8-31c4-48d7-852b-ab97173a00f4 (Palantir Data Scientist): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cib41bjouVsr1V3RE2DmE'}; b2b4ac90-ed7d-494d-b873-b3d7d18ded05 (Advanced Health Data Scientist, Lead): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cib41c8cpK317p4P7zndP'}; 0e31faab-cba7-4afa-95bc-fe0cc6914fc2 (Product Data Scientist (Growth)): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cib41cWCZezMe1X6HrMYw'}; a702d2f1-2a4e-4eb6-98bc-b206c08998ac (Data Scientist 2-KR-6196): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cib41csmbwNbjqciEP3Xp'}; dc27006b-7fe1-4e7e-abac-9b04388ead55 (Senior Data Scientist, Marketing Analytics): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cib41dFLziz4796FaYhcz'}"
+    "error_message": "ca1b5dc8-31c4-48d7-852b-ab97173a00f4 (Palantir Data Scientist): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CicEMRJyeSmuAF2LPFn1r'}; b2b4ac90-ed7d-494d-b873-b3d7d18ded05 (Advanced Health Data Scientist, Lead): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CicEMRcpgfJPF6gBkE6jg'}; 0e31faab-cba7-4afa-95bc-fe0cc6914fc2 (Product Data Scientist (Growth)): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CicEMRuC9kLh5mfTjQ2mp'}; a702d2f1-2a4e-4eb6-98bc-b206c08998ac (Data Scientist 2-KR-6196): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CicEMSBK7G5xcDupPztHa'}; dc27006b-7fe1-4e7e-abac-9b04388ead55 (Senior Data Scientist, Marketing Analytics): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CicEMSTvRJDLWEUDZ56Zd'}; 472bd7d5-c9f4-4944-b999-eb5605b2e5f7 (Senior Data Scientist): Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CicEMSjoZT9ApNKTSaYF4'}"
   },
   "digest": {
     "status": "success",
-    "started_at": "2027-01-01T04:18:30.493088+00:00",
-    "finished_at": "2027-01-01T04:18:33.601545+00:00",
+    "started_at": "2027-01-01T19:14:43.103917+00:00",
+    "finished_at": "2027-01-01T19:14:43.596225+00:00",
     "items_processed": 0,
     "items_new": 0,
     "llm_errors": 0,
@@ -21,8 +21,8 @@
   },
   "pipeline": {
     "status": "success",
-    "started_at": "2027-01-01T04:15:29.083064+00:00",
-    "finished_at": "2027-01-01T04:18:34.239895+00:00",
+    "started_at": "2027-01-01T19:08:55.948947+00:00",
+    "finished_at": "2027-01-01T19:14:43.717666+00:00",
     "items_processed": 4,
     "items_new": 0,
     "llm_errors": 0,
@@ -31,22 +31,22 @@
   },
   "discovery": {
     "status": "success",
-    "started_at": "2027-01-01T04:15:33.164597+00:00",
-    "finished_at": "2027-01-01T04:15:37.524831+00:00",
-    "items_processed": 0,
-    "items_new": 0,
+    "started_at": "2027-01-01T19:09:01.162465+00:00",
+    "finished_at": "2027-01-01T19:09:03.009680+00:00",
+    "items_processed": 1,
+    "items_new": 1,
     "llm_errors": 0,
     "llm_cost_usd": 0.0,
     "error_message": null
   },
   "digest_source": {
     "status": "success",
-    "started_at": "2027-01-01T04:15:40.427633+00:00",
-    "finished_at": "2027-01-01T04:18:26.433626+00:00",
+    "started_at": "2027-01-01T19:09:05.619916+00:00",
+    "finished_at": "2027-01-01T19:14:39.832853+00:00",
     "items_processed": 0,
     "items_new": 0,
-    "llm_errors": 31,
-    "llm_cost_usd": 0.02,
+    "llm_errors": 32,
+    "llm_cost_usd": 0.025,
     "error_message": null
   }
 }
